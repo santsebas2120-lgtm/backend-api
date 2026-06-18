@@ -1,16 +1,46 @@
-# React + Vite
+# Shoes Sport Family - Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Proyecto académico desarrollado para la evidencia GA7-220501096-AA4-EV03.
 
-Currently, two official plugins are available:
+## Descripción
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Shoes Sport Family es una aplicación web desarrollada para administrar la información del sistema mediante un frontend construido con React y Vite y conectado a un backend desarrollado con Node.js, Express, MySQL y JWT.
 
-## React Compiler
+## Tecnologías utilizadas
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* React
+* Vite
+* Axios
+* JavaScript
+* HTML
+* CSS
 
-## Expanding the ESLint configuration
+## Funcionalidades
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* Inicio de sesión mediante JWT.
+* Consumo de API.
+* Visualización de usuarios.
+* Conexión con el backend.
+* Interfaz web dinámica.
+
+## Instalación
+
+Instalar dependencias:
+
+npm install
+
+Ejecutar la aplicación:
+
+npm run dev
+
+Aplicación disponible en:
+
+http://localhost:5173
+
+## Autor
+
+Maye
+
+## Proyecto formativo
+
+Shoes Sport Family
